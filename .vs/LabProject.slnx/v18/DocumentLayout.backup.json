@@ -1,0 +1,138 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ertug\\Desktop\\LabProject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{65F87A6D-5C79-C387-1AF3-FEDEBF7F9E47}|LabProject\\LabProject.csproj|c:\\users\\ertug\\desktop\\labproject\\labproject\\files\\books.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{65F87A6D-5C79-C387-1AF3-FEDEBF7F9E47}|LabProject\\LabProject.csproj|solutionrelative:labproject\\files\\books.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65F87A6D-5C79-C387-1AF3-FEDEBF7F9E47}|LabProject\\LabProject.csproj|c:\\users\\ertug\\desktop\\labproject\\labproject\\services\\bookservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65F87A6D-5C79-C387-1AF3-FEDEBF7F9E47}|LabProject\\LabProject.csproj|solutionrelative:labproject\\services\\bookservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65F87A6D-5C79-C387-1AF3-FEDEBF7F9E47}|LabProject\\LabProject.csproj|c:\\users\\ertug\\desktop\\labproject\\labproject\\repositories\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65F87A6D-5C79-C387-1AF3-FEDEBF7F9E47}|LabProject\\LabProject.csproj|solutionrelative:labproject\\repositories\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65F87A6D-5C79-C387-1AF3-FEDEBF7F9E47}|LabProject\\LabProject.csproj|c:\\users\\ertug\\desktop\\labproject\\labproject\\manageapp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65F87A6D-5C79-C387-1AF3-FEDEBF7F9E47}|LabProject\\LabProject.csproj|solutionrelative:labproject\\manageapp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65F87A6D-5C79-C387-1AF3-FEDEBF7F9E47}|LabProject\\LabProject.csproj|c:\\users\\ertug\\desktop\\labproject\\labproject\\enums\\bookstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65F87A6D-5C79-C387-1AF3-FEDEBF7F9E47}|LabProject\\LabProject.csproj|solutionrelative:labproject\\enums\\bookstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65F87A6D-5C79-C387-1AF3-FEDEBF7F9E47}|LabProject\\LabProject.csproj|c:\\users\\ertug\\desktop\\labproject\\labproject\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65F87A6D-5C79-C387-1AF3-FEDEBF7F9E47}|LabProject\\LabProject.csproj|solutionrelative:labproject\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65F87A6D-5C79-C387-1AF3-FEDEBF7F9E47}|LabProject\\LabProject.csproj|c:\\users\\ertug\\desktop\\labproject\\labproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65F87A6D-5C79-C387-1AF3-FEDEBF7F9E47}|LabProject\\LabProject.csproj|solutionrelative:labproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Books.json",
+              "DocumentMoniker": "C:\\Users\\ertug\\Desktop\\LabProject\\LabProject\\Files\\Books.json",
+              "RelativeDocumentMoniker": "LabProject\\Files\\Books.json",
+              "ToolTip": "C:\\Users\\ertug\\Desktop\\LabProject\\LabProject\\Files\\Books.json",
+              "RelativeToolTip": "LabProject\\Files\\Books.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-22T16:51:20.641Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Repository.cs",
+              "DocumentMoniker": "C:\\Users\\ertug\\Desktop\\LabProject\\LabProject\\Repositories\\Repository.cs",
+              "RelativeDocumentMoniker": "LabProject\\Repositories\\Repository.cs",
+              "ToolTip": "C:\\Users\\ertug\\Desktop\\LabProject\\LabProject\\Repositories\\Repository.cs",
+              "RelativeToolTip": "LabProject\\Repositories\\Repository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T16:46:43.9Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ManageApp.cs",
+              "DocumentMoniker": "C:\\Users\\ertug\\Desktop\\LabProject\\LabProject\\ManageApp.cs",
+              "RelativeDocumentMoniker": "LabProject\\ManageApp.cs",
+              "ToolTip": "C:\\Users\\ertug\\Desktop\\LabProject\\LabProject\\ManageApp.cs",
+              "RelativeToolTip": "LabProject\\ManageApp.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAiwAoAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T15:26:18.165Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BookService.cs",
+              "DocumentMoniker": "C:\\Users\\ertug\\Desktop\\LabProject\\LabProject\\Services\\BookService.cs",
+              "RelativeDocumentMoniker": "LabProject\\Services\\BookService.cs",
+              "ToolTip": "C:\\Users\\ertug\\Desktop\\LabProject\\LabProject\\Services\\BookService.cs",
+              "RelativeToolTip": "LabProject\\Services\\BookService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T15:25:26.531Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BookStatus.cs",
+              "DocumentMoniker": "C:\\Users\\ertug\\Desktop\\LabProject\\LabProject\\Enums\\BookStatus.cs",
+              "RelativeDocumentMoniker": "LabProject\\Enums\\BookStatus.cs",
+              "ToolTip": "C:\\Users\\ertug\\Desktop\\LabProject\\LabProject\\Enums\\BookStatus.cs",
+              "RelativeToolTip": "LabProject\\Enums\\BookStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T15:21:56.213Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Book.cs",
+              "DocumentMoniker": "C:\\Users\\ertug\\Desktop\\LabProject\\LabProject\\Models\\Book.cs",
+              "RelativeDocumentMoniker": "LabProject\\Models\\Book.cs",
+              "ToolTip": "C:\\Users\\ertug\\Desktop\\LabProject\\LabProject\\Models\\Book.cs",
+              "RelativeToolTip": "LabProject\\Models\\Book.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAjwDEAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T15:13:29.304Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ertug\\Desktop\\LabProject\\LabProject\\Program.cs",
+              "RelativeDocumentMoniker": "LabProject\\Program.cs",
+              "ToolTip": "C:\\Users\\ertug\\Desktop\\LabProject\\LabProject\\Program.cs",
+              "RelativeToolTip": "LabProject\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T15:10:30.136Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
